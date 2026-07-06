@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix Clone</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FAVICON Logo-->
+    <link rel="shortcut icon" href="./netflix-logo.jpeg" type="image/x-icon">
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Navigation Bar -->
+        <nav>
+            <img src="https://images.ctfassets.net/y2ske730sjqp/821Wg4N9hJD8vs5FBcCGg/9eaf66123397cc61be14e40174123c40/Vector__3_.svg?w=460"
+                alt="Netflix Logo" class="logo">
+
+            <!-- for opening/closing the navbar on mobile -->
+            <input type="checkbox" id="nav-toggle" class="nav-toggle">
+
+            <!-- hamburger icon -->
+            <label for="nav-toggle" class="hamburger">&#9776;</label>
+
+            <div class="nav-menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">TV Show</a></li>
+                    <li><a href="#">Movies</a></li>
+                    <li><a href="#">New & Popular</a></li>
+                </ul>
+            </div>
+
+            <button class="sign-in-btn">Sign In</button>
+        </nav>
+
+        <!-- Banner Information -->
+        <div class="banner-content">
+            <h2>Zaio Content on your Calendar</h2>
+
+            <p>
+                Keep track of your learning schedule and never miss a lesson.
+            </p>
+
+            <button class="play-btn">
+                <i class="fa-solid fa-play"></i>
+                Play
+            </button>
+            <button class="info-btn">More Info</button>
+        </div>
+    </section>
+
+    <!-- Get Started Section -->
+    <section class="get-started">
+
+        <h2>Ready to Watch?</h2>
+        <p>
+            Enter your email to create or restart your membership.
+        </p>
+
+        <label for="email">Email Address</label>
+        <input type="email" id="email" placeholder="Enter your email">
+
+        <button>Get Started</button>
+    </section>
+
+    <!-- Trailer Section -->
+    <section class="trailer">
+        <h2>Watch the Trailer</h2>
+        <video width="1080" height="720" controls>
+            <source src="/trailer.mp4" type="video/mp4">
+        </video>
+    </section>
+
+    <!-- FAQ Secion -->
+    <section class="faq-accordion">
+
+        <h2>Frequently Asked Questions</h2>
+        <!-- Q1 -->
+        <details class="faq-item" name="faq-group" open>
+            <summary class="faq-question">What is Zaio content on your Calendar?</summary>
+            <p class="faq-answer">
+                Zaio content on your Calendar...
+            </p>
+        </details>
+
+        <!-- Q2 -->
+        <details class="faq-item" name="faq-group">
+            <summary class="faq-question">What is Zaio content on your Calendar?</summary>
+            <p class="faq-answer">
+                Zaio content on your Calendar...
+            </p>
+        </details>
+
+        <!-- Q3 -->
+        <details class="faq-item" name="faq-group">
+            <summary class="faq-question">What is Zaio content on your Calendar?</summary>
+            <p class="faq-answer">
+                Zaio content on your Calendar...
+            </p>
+        </details>
+
+        <!-- Q4 -->
+        <details class="faq-item" name="faq-group">
+            <summary class="faq-question">What is Zaio content on your Calendar?</summary>
+            <p class="faq-answer">
+                Zaio content on your Calendar...
+            </p>
+        </details>
+
+        <!-- Q5 -->
+        <details class="faq-item" name="faq-group">
+            <summary class="faq-question">What is Zaio content on your Calendar?</summary>
+            <p class="faq-answer">
+                Zaio content on your Calendar...
+            </p>
+        </details>
+    </section>
+
+    <!-- Footer section-->
+    <section class="footer-section">
+        <footer class="footer">
+            <p class="footer-contact">
+                Questions? <a href="#" class="footer-link-red">Contact Us.</a>
+            </p>
+
+            <!-- footer links -->
+            <ul class="footer-links">
+                <li><a href="#">FAQs</a></li>
+                <li><a href="#">Help Center</a></li>
+                <li><a href="#">Terms of Use</a></li>
+                <li><a href="#">Privacy</a></li>
+                <li><a href="#">Cookie Preference</a></li>
+            </ul>
+
+            <p class="footer-copyright">
+                Netflix Clone &copy; 2024
+            </p>
+        </footer>
+    </section>
+</body>
+
+</html>
